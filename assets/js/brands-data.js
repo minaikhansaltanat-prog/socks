@@ -5,7 +5,7 @@ window.BRANDS = {
   yanmul: {
     slug: 'yanmul', name: 'Yanmul', isMain: true,
     country_kk: 'Моңғолия', country_ru: 'Монголия',
-    hero_img: '/assets/img/products/sock-05.jpg',
+    hero_img: 'assets/img/products/sock-05.jpg',
     h1_kk: 'Yanmul — Моңғолияның №1 наски бренді',
     h1_ru: 'Yanmul — бренд носков №1 из Монголии',
     sub_kk: 'ҚР бойынша ресми эксклюзивті дистрибьютор — тікелей складтан алып кетесіз.',
@@ -29,7 +29,7 @@ window.BRANDS = {
   nike: {
     slug: 'nike', name: 'Nike', isMain: false,
     country_kk: 'АҚШ', country_ru: 'США',
-    hero_img: '/assets/img/products/sock-04.jpg',
+    hero_img: 'assets/img/products/sock-04.jpg',
     h1_kk: 'Nike — Жалпыға белгілі. Ресми партнер арқылы — оптом бағада.',
     h1_ru: 'Nike — узнаваемый во всём мире. Через официального партнёра — по оптовой цене.',
     sub_kk: 'Дүние жүзіне танымал Nike наскилерін тікелей дистрибьютерден алыңыз. Барлық үлгі складта.',
@@ -53,7 +53,7 @@ window.BRANDS = {
   adidas: {
     slug: 'adidas', name: 'Adidas', isMain: false,
     country_kk: 'Германия', country_ru: 'Германия',
-    hero_img: '/assets/img/products/sock-08.jpg',
+    hero_img: 'assets/img/products/sock-08.jpg',
     h1_kk: 'Adidas — Германиялық инжиниринг, жаһандық мойындалу.',
     h1_ru: 'Adidas — немецкий инжиниринг, мировое признание.',
     sub_kk: 'Ultraboost, Stan Smith, Superstar стиліндегі наскилер — оптом бағада, сізге тікелей.',
@@ -77,7 +77,7 @@ window.BRANDS = {
   newbalance: {
     slug: 'newbalance', name: 'New Balance', isMain: false,
     country_kk: 'АҚШ', country_ru: 'США',
-    hero_img: '/assets/img/products/sock-06.jpg',
+    hero_img: 'assets/img/products/sock-06.jpg',
     h1_kk: 'New Balance — Американдық комфорт стандарты.',
     h1_ru: 'New Balance — американский стандарт комфорта.',
     sub_kk: 'Жайлылық пен классикалық стильге басымдық беретін наскилер — складта дайын тұрады.',
@@ -101,7 +101,7 @@ window.BRANDS = {
   jordan: {
     slug: 'jordan', name: 'Jordan', isMain: false,
     country_kk: 'АҚШ', country_ru: 'США',
-    hero_img: '/assets/img/products/sock-03.jpg',
+    hero_img: 'assets/img/products/sock-03.jpg',
     h1_kk: 'Jordan — Баскетбол мәдениетінің символы.',
     h1_ru: 'Jordan — символ баскетбольной культуры.',
     sub_kk: 'Street-style сатушыларға арналған жоғары маржалы, танымал Jumpman дизайны.',
@@ -125,7 +125,7 @@ window.BRANDS = {
   asics: {
     slug: 'asics', name: 'ASICS', isMain: false,
     country_kk: 'Жапония', country_ru: 'Япония',
-    hero_img: '/assets/img/products/sock-04.jpg',
+    hero_img: 'assets/img/products/sock-04.jpg',
     h1_kk: 'ASICS — Жапон дәлдігі, спорттық технология.',
     h1_ru: 'ASICS — японская точность, спортивные технологии.',
     sub_kk: 'Жүгірушілер мен спортшыларға арналған техникалық наскилер.',
@@ -149,7 +149,7 @@ window.BRANDS = {
   puma: {
     slug: 'puma', name: 'Puma', isMain: false,
     country_kk: 'Германия', country_ru: 'Германия',
-    hero_img: '/assets/img/products/sock-02.jpg',
+    hero_img: 'assets/img/products/sock-02.jpg',
     h1_kk: 'Puma — Спорт пен стильдің тіркесімі.',
     h1_ru: 'Puma — сочетание спорта и стиля.',
     sub_kk: 'Жас аудиторияға арналған заманауи дизайн, қолжетімді баға саясаты.',

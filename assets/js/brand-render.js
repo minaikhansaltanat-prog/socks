@@ -89,7 +89,7 @@
     var grid = document.getElementById('brand-products');
     grid.innerHTML = '';
     b.products.forEach(function (n, i) {
-      var img = '/assets/img/products/sock-' + String(n).padStart(2, '0') + '.jpg';
+      var img = 'assets/img/products/sock-' + String(n).padStart(2, '0') + '.jpg';
       var card = el('div', { class: 'card product-card', 'data-img': img, 'data-brand': b.name, 'data-title': b.name + ' Sock #' + (i + 1), 'data-price': '1 200 — 1 800 ₸/жұп', 'data-moq': b.moq_kk });
       card.innerHTML =
         '<div class="product-thumb"><img src="' + img + '" alt="' + b.name + ' наски ' + (i + 1) + '" loading="lazy">' +
