@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Бренд — STEPKZ</title>
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/components.css">
+<link rel="stylesheet" href="/assets/css/sections.css">
+</head>
+<body data-page="brands">
+
+<div data-include="/partials/header.html"></div>
+
+<main>
+
+  <section class="brand-hero">
+    <div class="container">
+      <div class="breadcrumbs" style="color:rgba(255,255,255,.6);">
+        <a href="/index.html" data-kk="Басты бет" data-ru="Главная" style="color:rgba(255,255,255,.6);">Басты бет</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        <a href="/brands.html" data-kk="Брендтер" data-ru="Бренды" style="color:rgba(255,255,255,.6);">Брендтер</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        <span id="bc-brand-name" style="color:#fff;">Yanmul</span>
+      </div>
+      <div class="brand-hero-grid">
+        <div>
+          <span id="brand-main-badge" class="badge badge-gold" style="display:none;margin-bottom:16px;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6Z"/></svg>
+            <span data-kk="Негізгі бренд" data-ru="Главный бренд">Негізгі бренд</span>
+          </span>
+          <h1 id="brand-h1">Yanmul</h1>
+          <p class="lead" id="brand-sub"></p>
+          <div class="hero-cta-row">
+            <a href="#brand-order" class="btn btn-primary btn-lg">
+              <span data-kk="Прайс-лист сұрату" data-ru="Запросить прайс">Прайс-лист сұрату</span>
+            </a>
+            <a id="brand-wa" href="#" target="_blank" rel="noopener" class="btn btn-outline btn-lg" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff;">
+              WhatsApp
+            </a>
+          </div>
+          <div class="brand-hero-facts" id="brand-facts"></div>
+        </div>
+        <div class="brand-hero-visual">
+          <img id="brand-hero-img" src="/assets/img/products/sock-05.jpg" alt="Бренд наски">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad">
+    <div class="container">
+      <div class="brand-about reveal">
+        <div class="brand-about-media">
+          <img id="brand-about-img" src="" alt="Бренд туралы">
+        </div>
+        <div>
+          <div class="eyebrow" id="brand-country" data-kk="Моңғолия" data-ru="Монголия">Моңғолия</div>
+          <h2 data-kk="Бренд туралы" data-ru="О бренде">Бренд туралы</h2>
+          <p id="brand-about-text"></p>
+          <div class="benefit-list" id="brand-benefits" style="margin-top:24px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video block placeholder -->
+  <section class="pad-sm bg-alt">
+    <div class="container">
+      <div class="card reveal" style="display:flex;align-items:center;gap:20px;padding:26px 28px;max-width:760px;margin:0 auto;">
+        <div style="width:64px;height:64px;border-radius:50%;background:var(--ink-navy);display:flex;align-items:center;justify-content:center;flex:none;">
+          <svg viewBox="0 0 24 24" fill="#fff" stroke="none" style="width:22px;height:22px;margin-left:2px;"><path d="M8 5v14l11-7Z"/></svg>
+        </div>
+        <div>
+          <strong style="display:block;color:var(--ink-navy);font-family:var(--font-head);" data-kk="Бренд туралы видео дайындалу үстінде" data-ru="Видео о бренде в разработке">Бренд туралы видео дайындалу үстінде</strong>
+          <span style="font-size:.88rem;color:var(--ink-muted);" data-kk="Жақын арада складтан түсірілген шолу қосылады" data-ru="Скоро добавим обзор, снятый на складе">Жақын арада складтан түсірілген шолу қосылады</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products gallery -->
+  <section class="pad" id="brand-order">
+    <div class="container">
+      <div class="section-head center reveal">
+        <div class="eyebrow" data-kk="Каталог" data-ru="Каталог">Каталог</div>
+        <h2 data-kk="Бренд үлгілері" data-ru="Модели бренда">Бренд үлгілері</h2>
+        <p id="brand-moq"></p>
+      </div>
+      <div class="product-grid reveal" id="brand-products"></div>
+    </div>
+  </section>
+
+  <!-- Price-list request form -->
+  <section class="pad bg-alt">
+    <div class="container">
+      <div class="contact-grid reveal" style="align-items:flex-start;">
+        <div>
+          <div class="eyebrow" data-kk="Прайс-лист" data-ru="Прайс-лист">Прайс-лист</div>
+          <h2 data-kk="Толық прайс-листті алу" data-ru="Получить полный прайс-лист">Толық прайс-листті алу</h2>
+          <p data-kk="Email немесе телефон нөміріңізді қалдырыңыз — менеджер 1 жұмыс күні ішінде толық прайс-лист пен үлгі каталогын жібереді." data-ru="Оставьте email или номер телефона — менеджер в течение 1 рабочего дня отправит полный прайс-лист и каталог моделей.">Email немесе телефон нөміріңізді қалдырыңыз — менеджер 1 жұмыс күні ішінде толық прайс-лист пен үлгі каталогын жібереді.</p>
+          <div class="brand-contact-row">
+            <span class="contact-pill wa">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+              <span data-kk="Жылдам жауап" data-ru="Быстрый ответ">Жылдам жауап</span>
+            </span>
+            <span class="contact-pill tg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              <span data-kk="Telegram арқылы да" data-ru="Также через Telegram">Telegram арқылы да</span>
+            </span>
+          </div>
+        </div>
+        <form class="card contact-form-card" data-form>
+          <div class="field">
+            <label data-kk="Атыңыз" data-ru="Ваше имя">Атыңыз</label>
+            <input type="text" required data-kk-ph="Аты-жөніңіз" data-ru-ph="Ваше имя" placeholder="Аты-жөніңіз">
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label>Email</label>
+              <input type="email" placeholder="email@example.com">
+            </div>
+            <div class="field">
+              <label data-kk="Телефон" data-ru="Телефон">Телефон</label>
+              <input type="tel" required placeholder="+7 (___) ___-__-__">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">
+            <span data-kk="Прайс-лист сұрату" data-ru="Запросить прайс">Прайс-лист сұрату</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div data-include="/partials/footer.html"></div>
+
+<div class="lightbox">
+  <div class="lightbox-inner">
+    <div class="lightbox-media">
+      <img src="" alt="">
+      <button class="lightbox-nav prev" aria-label="Алдыңғы"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="lightbox-nav next" aria-label="Келесі"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+    <div class="lightbox-body">
+      <button class="lightbox-close" aria-label="Жабу"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <div class="p-brand" data-lb-brand style="color:var(--accent-dark);font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px;"></div>
+      <h3 data-lb-title style="margin-bottom:14px;"></h3>
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px;">
+        <span data-lb-price style="font-family:var(--font-head);font-weight:800;font-size:1.3rem;color:var(--ink-navy);"></span>
+        <span data-lb-moq class="badge badge-green"></span>
+      </div>
+      <a href="https://wa.me/77011234567" target="_blank" rel="noopener" class="btn btn-primary btn-block">
+        <span data-kk="WhatsApp арқылы тапсырыс беру" data-ru="Заказать через WhatsApp">WhatsApp арқылы тапсырыс беру</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="toast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span></span></div>
+
+<script src="/assets/js/brands-data.js"></script>
+<script src="/assets/js/brand-render.js"></script>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
